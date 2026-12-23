@@ -1,0 +1,3 @@
+Technology icons from https://skillicons.dev/ (https://github.com/tandpfun/skill-icons)
+Badges from https://shields.io/
+Generated sections via https://github.com/maurodesouza/profile-readme-generator

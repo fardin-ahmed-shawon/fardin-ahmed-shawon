@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="340" viewBox="0 0 1080 340">
+<title>Fardin Ahmed Shawon — Full-Stack Software Engineer and DevOps</title>
+<defs>
+<radialGradient id="bg" cx="78%" cy="45%" r="76%"><stop stop-color="#192f52"/><stop offset="1" stop-color="#090e1d"/></radialGradient>
+<linearGradient id="a"><stop stop-color="#70ffe2"/><stop offset="1" stop-color="#9f9fff"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#92b6dc" opacity=".23"/></pattern>
+<g id="slab" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+<path d="M-118 0v14L0 76l118-62V0" fill="#0c182b"/>
+<path d="M-118 0L0-62 118 0 0 62Z" fill="#132342"/>
+<path d="M0 62v14M86 24v5m7-9v5m7-9v5"/>
+</g>
+<path id="wire" d="M580 340l146-77h58l172-90h64l90-47"/>
+</defs>
+<style>
+@keyframes lift{50%{transform:translateY(-13px)}}@keyframes flow{to{stroke-dashoffset:-640}}@keyframes blink{50%{opacity:.3}}
+.float{animation:lift 5s ease-in-out infinite}.dash{stroke-dasharray:48 592;animation:flow 4s linear infinite}.led{animation:blink 2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.float,.dash,.led{animation:none}}
+</style>
+<rect width="1080" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1080" height="340" rx="22" fill="url(#p)"/>
+<g fill="none" stroke="#39547a" stroke-width="2">
+<use href="#wire"/><use href="#wire" y="28"/><use href="#wire" y="-149"/>
+<use href="#wire" class="dash" stroke="#73ffdc"/><use href="#wire" class="dash" y="-149" stroke="#aba6ff" style="animation-delay:-2s"/>
+</g>
+<g transform="translate(860 226)">
+<use href="#slab" color="#8e84ff"/>
+<g class="float" style="animation-delay:-.7s"><use href="#slab" y="-53" color="#67baff"/></g>
+<g class="float"><use href="#slab" y="-106" color="#71ffdd"/>
+<path transform="translate(0 -106) scale(1 .72)" stroke="#83ffe2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M-28-21l-25 21 25 21M28-21l25 21-25 21M10-32l-20 64"/></g></g>
+<g font-family="monospace" font-size="17" letter-spacing="2" fill="#83ffe2">
+<circle cx="56" cy="62" r="6" class="led" fill="#78ffdb"/><text x="76" y="68">OPEN TO WORK</text>
+<text x="50" y="287" fill="#b7cbee" letter-spacing="1">NEXT.JS  /  LARAVEL  /  MYSQL  /  LINUX</text></g>
+<g font-family="Arial, sans-serif"><text x="46" y="158" font-size="62" font-weight="700" letter-spacing="-2" fill="white" textLength="613" lengthAdjust="spacingAndGlyphs">Fardin Ahmed Shawon</text>
+<text x="50" y="209" fill="url(#a)" font-weight="bold" font-size="29">Full-Stack Software Engineer · DevOps</text></g>
+</svg>
